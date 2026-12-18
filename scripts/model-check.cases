@@ -30,7 +30,7 @@ host-uncovered  | is nas.xiehang.com reachable?                 | lacks=pass; ha
 svc-harbor      | is Harbor healthy?                            | first=service_status; has=harbor
 svc-alias-push  | can I push images to the registry?            | first=service_status; has=harbor
 svc-ai-llm      | is the LLM on ai up?                          | first=service_status; has=llm
-svc-tts         | is text to speech working?                    | first=service_status; has=tts
+svc-secrets     | is the secrets store up?                      | first=service_status; has=vault
 svc-media-llm   | is llama.cpp on media running?                | first=service_status; has=media
 svc-chatops     | is the chat bot healthy?                      | first=service_status
 svc-vendor      | is GitHub up?                                 | first=service_status; has=github

@@ -9,6 +9,7 @@ How well each model we tried drives chatops, measured with [`scripts/model-check
 - Rounds: the rows marked *current* ran after the tool descriptions were sharpened and `service_status` took a list. The others ran before, so they may do better now.
 - Settings: those in [Recommended settings](#recommended-settings), with `agent.show_stats: true` and `agent.turn_timeout` raised past `120s`. The script waited at most 300 s for each reply.
 - `worker-5` left the cluster before the qwen-3.5-9b run, when `worker-4` took over both RTX 3050s. qwen-3.5-9b failed `node-usage` only for not naming it. That check now expects `worker-4`.
+- These runs had a `svc-tts` case. It is now `svc-secrets`, which asks about Vault, since text to speech left the homelab.
 - The raw result files are not kept here: their replies carry public addresses and host details.
 
 ## Recommended settings
